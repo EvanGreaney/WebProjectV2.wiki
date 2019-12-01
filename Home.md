@@ -1,9 +1,8 @@
 Welcome to the Legendary MotorSport Web App
 
-There are Five main components to my App
+This is a Single Page Application that contains four components that allow users to advertise cars and view exisiting cars from the catalogue.
 
-## Home: 
-This redirects you to the home page from any other component.
+There are Four main components to my App
 
 ## Add Car:
 This Component adds a car to your database which can then be read in by your car Catalogue Component
